@@ -1,5 +1,3 @@
-# Chat Tag Structure
-
 Chatty is a jQuery add-on that creates a chatbot-like experience from a json question format.
 
 ## Tag types
@@ -47,8 +45,17 @@ There are four types of input tag: `checkbox`, `text`, `radio`, and `custom`. Th
     name: "beds",
     "chat-msg": "Hi, I can help you find an apartment. How many bedrooms are you looking for?",
     children: [
+        {
+            value: "v1",
+            text: "version one",
+            subtext: "better version"
+        }
+        {
+            value: "v2",
+            text: "version two",
+            subtext: "Unstable!!"
+        }
     ],
-    placeholder: "Choose one of the above",
-    submitBarStyle: 'full-submit'
+    placeholder: "Type to filter the list",
 },
 ```
