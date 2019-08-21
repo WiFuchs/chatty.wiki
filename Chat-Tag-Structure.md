@@ -38,4 +38,17 @@ In the message tag, only the `type` and `"chat-msg"` fields are required. The re
 
 ### The Input Tag
 
-There are three types of input tag
+There are four types of input tag: `checkbox`, `text`, `radio`, and `custom`. They are very similar to their HTML counterparts, with the exception of `custom`.
+
+```javascript
+{
+    type: "input",
+    tag: "radio",
+    name: "beds",
+    "chat-msg": "Hi, I can help you find an apartment. How many bedrooms are you looking for?",
+    children: [
+    ],
+    placeholder: "Choose one of the above",
+    submitBarStyle: 'full-submit'
+},
+```
