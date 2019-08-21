@@ -1,0 +1,41 @@
+# Chat Tag Structure
+
+Chatty is a jQuery add-on that creates a chatbot-like experience from a json question format.
+
+## Tag types
+
+There are two categories of tags. `input` tags collect user input, while `msg` tags display a message, and then advance to the next tag after a time delay.
+
+### Common Options
+
+```javascript
+{
+    submitBarStyle: "hide", //Adds class to submit bar. Supported options are "hide", "full-submit", customization possible.
+    content: function() {
+            return '<div>I am additional content!</div>';
+        }
+}
+```
+
+`submitBarStyle` adds a class to the Submit Bar at the bottom of the chatbox. Supported classes are `hide`, `full-submit` and no value (default). Customization possible through different classes
+
+`content` is any function that returns a string with additional content to be rendered in the chat message. Content functions can be async, think retrieving data from a slow api. If the `showLoader` option is also set to `true`, a loading icon will display while the content function renders the additional content.
+
+`delay` is how long to wait, in milliseconds, before showing the next message. This is typically only relevant for `"chat-msg"` tags, but is supported for all.
+
+
+### The Message Tag
+
+In the message tag, only the `type` and `"chat-msg"` fields are required. The rest are optional.
+
+```javascript
+{
+    type: "msg",
+    "chat-msg": "Welcome to Chatty!"
+    //Plus any additional options listed above
+}
+```
+
+### The Input Tag
+
+There are three types of input tag
