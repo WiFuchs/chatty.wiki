@@ -1,0 +1,3 @@
+Welcome to the Chatty wiki!
+
+Here you will find everything that you need to create a simple "chatbot" experience...
