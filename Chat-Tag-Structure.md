@@ -19,6 +19,12 @@ There are two categories of tags. `input` tags collect user input, while `msg` t
 
 * `content` is any function that returns a string with additional content to be rendered in the chat message. Content functions can be async, think retrieving data from a slow api. If the `showLoader` option is also set to `true`, a loading icon will display while the content function renders the additional content.
 
+* `callback` is any function that you wish to call when the tag is initially rendered. This *does not* wait for user input. For that, use `submit`. `callback` is most often used to request more tags, or to send chat data to an api.
+
+* `success` is called when the user successfully submits the tag. It is passed `data`, the chat data up to this point, including the tag that was just submitted. It is often used to create branching flows based off of user input.
+
+* `invalid` is the text that should display when the user submits invalid input (e.g. no radio selected or empty text) to a non-optional tag.
+
 * `delay` is how long to wait, in milliseconds, before showing the next message. This is typically only relevant for `"chat-msg"` tags, but is supported for all.
 
 * `optional` determines if user input is required or not.
